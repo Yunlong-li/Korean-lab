@@ -1,0 +1,259 @@
+:root {
+  --vp-c-brand-1: #0f766e;
+  --vp-c-brand-2: #148a80;
+  --vp-c-brand-3: #2dd4bf;
+  --vp-c-brand-soft: rgba(20, 138, 128, 0.14);
+  --lab-ink: #172026;
+  --lab-muted: #5c6b73;
+  --lab-line: rgba(23, 32, 38, 0.12);
+  --lab-sun: #f6c85f;
+  --lab-coral: #ef6f6c;
+  --lab-blue: #3a86ff;
+}
+
+.VPHome {
+  background:
+    linear-gradient(180deg, rgba(15, 118, 110, 0.07), transparent 28rem),
+    linear-gradient(90deg, rgba(246, 200, 95, 0.08), rgba(58, 134, 255, 0.08));
+}
+
+.VPHero .name,
+.VPHero .text {
+  letter-spacing: 0;
+}
+
+.VPHero .tagline {
+  max-width: 42rem;
+  color: var(--lab-muted);
+}
+
+.VPImage.image-src {
+  border-radius: 24px;
+  box-shadow: 0 24px 80px rgba(15, 118, 110, 0.18);
+}
+
+.lab-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin: 32px 0;
+}
+
+.lab-strip a,
+.lab-strip span {
+  min-height: 88px;
+  padding: 18px;
+  border: 1px solid var(--lab-line);
+  border-radius: 8px;
+  background: var(--vp-c-bg);
+  color: var(--vp-c-text-1);
+  text-decoration: none;
+}
+
+.lab-strip strong {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 20px;
+}
+
+.week-grid,
+.phrase-grid,
+.writing-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.week-grid article,
+.phrase-grid article,
+.writing-grid article {
+  padding: 18px;
+  border: 1px solid var(--lab-line);
+  border-radius: 8px;
+  background: var(--vp-c-bg);
+}
+
+.week-grid h3,
+.phrase-grid h3,
+.writing-grid h3 {
+  margin-top: 0;
+}
+
+.trainer {
+  margin: 28px 0;
+  padding: 22px;
+  border: 1px solid var(--lab-line);
+  border-radius: 8px;
+  background: linear-gradient(135deg, rgba(20, 138, 128, 0.1), rgba(246, 200, 95, 0.14));
+}
+
+.trainer-stage {
+  min-height: 240px;
+  display: grid;
+  place-items: center;
+  align-content: center;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.72);
+  text-align: center;
+}
+
+.dark .trainer-stage {
+  background: rgba(23, 32, 38, 0.62);
+}
+
+.trainer-kicker,
+.trainer-note {
+  margin: 0;
+  color: var(--lab-muted);
+  font-size: 14px;
+}
+
+.dark .trainer-kicker,
+.dark .trainer-note {
+  color: rgba(235, 245, 245, 0.72);
+}
+
+.trainer-hangul {
+  margin: 10px 0;
+  font-size: 92px;
+  line-height: 1;
+  font-weight: 800;
+  color: var(--vp-c-brand-1);
+}
+
+.trainer-roman {
+  margin: 0;
+  font-size: 18px;
+  color: var(--vp-c-text-1);
+}
+
+.trainer-hint {
+  max-width: 480px;
+  margin: 14px auto 0;
+  color: var(--vp-c-text-2);
+}
+
+.trainer-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.primary-button,
+.ghost-button,
+.icon-button {
+  min-height: 42px;
+  border: 1px solid var(--lab-line);
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.primary-button {
+  padding: 0 18px;
+  border-color: transparent;
+  background: var(--vp-c-brand-1);
+  color: white;
+}
+
+.ghost-button {
+  padding: 0 16px;
+  background: var(--vp-c-bg);
+  color: var(--vp-c-text-1);
+}
+
+.icon-button {
+  width: 42px;
+  padding: 0;
+  background: var(--vp-c-bg);
+  color: var(--vp-c-text-1);
+  font-size: 26px;
+  line-height: 1;
+}
+
+.skill-board {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin: 26px 0;
+}
+
+.skill-card {
+  min-height: 196px;
+  padding: 18px;
+  border: 1px solid var(--lab-line);
+  border-radius: 8px;
+  background: var(--vp-c-bg);
+}
+
+.skill-badge {
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--vp-c-brand-soft);
+  color: var(--vp-c-brand-1);
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.skill-card h3 {
+  margin: 16px 0 8px;
+  font-size: 18px;
+  line-height: 1.35;
+}
+
+.skill-card p {
+  margin: 0;
+  color: var(--vp-c-text-2);
+}
+
+.audio-drill {
+  padding: 18px;
+  border-left: 4px solid var(--lab-coral);
+  background: rgba(239, 111, 108, 0.08);
+}
+
+.read-sample {
+  padding: 22px;
+  border-radius: 8px;
+  background: rgba(58, 134, 255, 0.08);
+  font-size: 20px;
+  line-height: 1.8;
+}
+
+@media (max-width: 860px) {
+  .lab-strip,
+  .skill-board {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .week-grid,
+  .phrase-grid,
+  .writing-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .lab-strip,
+  .skill-board {
+    grid-template-columns: 1fr;
+  }
+
+  .trainer {
+    padding: 14px;
+  }
+
+  .trainer-hangul {
+    font-size: 72px;
+  }
+
+  .trainer-stage {
+    min-height: 210px;
+  }
+}
